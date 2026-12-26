@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá! Eu sou a Adriana 👋
 
-<!--
-**adriana-abujanra/adriana-abujanra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professora da rede pública municipal de Praia Grande/SP, apaixonada por tecnologia na educação.
 
-Here are some ideas to get you started:
+## Sobre mim
+- 🎓 Mestra em Docência para a Educação Básica (UNESP)
+- 📚 Graduações em Pedagogia (UFSCar) e História (UNIFRAN)
+- 🤖 Trabalho com pensamento computacional e robótica desplugada no Ensino Fundamental I
+- 💻 Estudante de Análise e Desenvolvimento de Sistemas (IF Goiano)
+- 🧩 Formação em ABA e IA na educação
+- 👩‍🏫 Tutora/mediadora EaD (UNIVESP, UNESP, UNIFESP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que você encontra aqui
+Projetos e estudos da minha jornada entre educação e tecnologia: materiais de robótica desplugada, atividades de pensamento computacional e exercícios do curso de ADS.
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/adriana-abujanra-ferreira-540052457
+- Lattes: http://lattes.cnpq.br/8058708781049968
